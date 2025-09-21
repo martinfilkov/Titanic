@@ -60,9 +60,3 @@ The focus is on practicing a **full ML workflow**: data cleaning, exploratory an
 - Hyperparameter tuning with cross-validation is crucial to maximize performance.  
 
 ---
-
-## 🚀 Next Steps  
-- Try **Gradient Boosting** (XGBoost, LightGBM, CatBoost).  
-- Explore more advanced feature engineering (ticket numbers, cabin prefixes).  
-- Evaluate precision/recall trade-offs with a confusion matrix.  
-- Package workflow into a reproducible **ML pipeline**.  
